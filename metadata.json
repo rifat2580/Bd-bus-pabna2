@@ -1,0 +1,8 @@
+{
+  "name": "BD LOCAL PABNA 🇧🇩",
+  "description": "Realistic 3D Bangladesh local bus simulator featuring Pabna to Nagarbari routes, 3D bus garage, AI traffic, and passenger transport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
